@@ -9,14 +9,14 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 ### 1. Inventario real de proveedores y encargados
 
 - **Documento relacionado:** Política de privacidad, §5.
-- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, RevenueCat, Apple y Google; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
+- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, RevenueCat, Apple y Google, y de Expo (650 Industries) para el envío de notificaciones push, junto con Apple Push Notification service y Firebase Cloud Messaging; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
 - **Datos a reunir:** entidad legal, función, categorías de datos, región de procesamiento, plazo de retención, subencargados y enlace de privacidad.
 - **Criterio de cierre:** inventario contrastado contra producción y consolas, con enlaces y texto público corregidos si existen diferencias.
 
 ### 2. Transferencias internacionales
 
 - **Documento relacionado:** Política de privacidad, §6.
-- **Falta:** identificar los países o regiones reales de almacenamiento y acceso para cada proveedor, el mecanismo jurídico aplicable a cada transferencia y las salvaguardas disponibles.
+- **Falta:** identificar los países o regiones reales de almacenamiento y acceso para cada proveedor (incluido Expo, con sede en Estados Unidos, que procesa el token de envío y el contenido de cada notificación), el mecanismo jurídico aplicable a cada transferencia y las salvaguardas disponibles.
 - **Criterio de cierre:** mapa de transferencias validado, mecanismo documentado y canal definido para solicitar información sobre las salvaguardas.
 
 ### 3. Retención de registros técnicos y datos de proveedores
@@ -47,6 +47,13 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 - **Plan de mobile:** [Modales de primer inicio y actualización](propuestas/versus/04-plan-modales-legales-mobile.es.md). La base ya está incorporada en `main`: modal de primer inicio, host de actualizaciones, aceptación persistida y versiones de privacidad. Falta validar el despliegue y la integración específica de Versus.
 - **Documentos relacionados:** términos, compras por el costo de creación, privacidad por visibilidad/estadísticas y retención, y nuevo anexo Versus. Fijar fecha y versiones, archivar textos anteriores, contrastar con el despliegue y revisar el encuadre legal antes de publicar.
 - **Criterio de cierre:** mecánica, costo, soporte para correcciones/restituciones, reglas publicadas, enlaces, aceptación registrada y comunicación de tiendas coincidentes con el lanzamiento. Los premios o un pozo futuro requieren una revisión nueva.
+
+### 7. Aviso de privacidad por notificaciones push
+
+- **Versión preparada:** `privacy-2026-12-03`, vigente desde el 3 de diciembre de 2026; conserva la versión anterior en el historial indicado en el README.
+- **Verificado en `main` de mobile y API:** el registro de instalación se sincroniza incluso sin permiso de push; el token es de Expo; los estados de envío informan aceptación del proveedor, no entrega al teléfono. Se contrastaron preferencias, aperturas, borrado de cuenta y limpieza de registros.
+- **Falta:** comprobar la versión publicada en ambas URLs y, después, agregar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-03` en la API para presentar el aviso a usuarios existentes. Este repositorio no activa esa configuración ni verifica el despliegue de mobile/API.
+- **Criterio de cierre:** política publicada, API con la misma versión y aviso comprobado en una sesión existente. Es informativo; no exige una nueva aceptación de términos ni equivale a consentimiento publicitario.
 
 ## Puntos cerrados por los cambios incorporados en `main`
 
