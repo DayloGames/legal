@@ -39,21 +39,20 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 - **Falta:** antes de distribuir fuera de Argentina, revisar jurisdicción, consumidor, privacidad, menores, publicidad, tiendas, domicilio o canales obligatorios y traducciones para cada país.
 - **Criterio de cierre:** checklist por mercado e idioma, traducción revisada y contenido publicado en su ruta estable antes de habilitar la distribución.
 
-### 6. Lanzamiento del modo Versus
+### 6. Publicación del modo Versus productivo
 
-- **Propuesta:** [Reglas](propuestas/versus/01-reglas-versus.es.md), [integración y recompensas futuras](propuestas/versus/02-integracion-y-futuras-recompensas.es.md) y [comunicación y lanzamiento](propuestas/versus/03-comunicacion-y-lanzamiento.es.md). Son borradores fuera del sitio legal, visibles en este repositorio público.
-- **Verificado en el código local el 10 de noviembre de 2026:** crear cuesta **30 tokens**, solo para el creador; los invitados juegan gratis y no hay premios. La API informa el precio y cobra en la transacción de creación, con protección de reintentos y rechazo sin cobro si falta saldo. La app muestra el precio, pide confirmación y actualiza el saldo. Se retiró de los borradores la alternativa gratuita.
-- **También falta:** habilitar la consulta de reglas desde la app y su aceptación verificable antes de usar Versus, incluido el control del servidor. Al revisar `main` de mobile y API el 3 de diciembre de 2026, la aceptación anterior ya se conserva y existe un aviso de actualización en la sesión, pero no un enlace a las reglas ni un control específico de acceso a Versus. Contrastar con producción, clientes anteriores y sesiones abiertas.
-- **Plan de mobile:** [Modales de primer inicio y actualización](propuestas/versus/04-plan-modales-legales-mobile.es.md). La base ya está incorporada en `main`: modal de primer inicio, host de actualizaciones, aceptación persistida y versiones de privacidad. Falta validar el despliegue y la integración específica de Versus.
-- **Documentos relacionados:** términos, compras por el costo de creación, privacidad por visibilidad/estadísticas y retención, y nuevo anexo Versus. Fijar fecha y versiones, archivar textos anteriores, contrastar con el despliegue y revisar el encuadre legal antes de publicar.
-- **Criterio de cierre:** mecánica, costo, soporte para correcciones/restituciones, reglas publicadas, enlaces, aceptación registrada y comunicación de tiendas coincidentes con el lanzamiento. Los premios o un pozo futuro requieren una revisión nueva.
+- **Estado:** el responsable confirmó el 3 de diciembre de 2026 que Versus ya está productivo. Sus [reglas](documents/es/versus.es.md) se incorporan a `documents/es/` y a la navegación pública, con términos y compras actualizados. Crear cuesta 30 tokens al creador; invitados gratis y sin premios. La plantilla de recompensas futuras queda como borrador.
+- **Versiones:** `versus-v1`, `terms-2026-12-03` y `purchases-2026-12-03`, vigentes desde el 3 de diciembre de 2026. Los textos anteriores se conservan en el historial enlazado desde el README.
+- **También falta:** desplegar los resúmenes en `LEGAL_RELEASES` y configurar la nueva versión de términos en la API para comunicarla y pedir aceptación. El flujo existente registra versiones de términos/comunidad, pero no impide crear o jugar Versus sin aceptar. Sigue pendiente ese control específico, además de un enlace directo desde la pantalla Legal de mobile y la validación con clientes anteriores y sesiones abiertas.
+- **Operación:** contrastar la limpieza de jugadas/desafíos en producción y comprobar el procedimiento de soporte para correcciones y restitución de tokens. La publicación no habilita premios ni modifica la mecánica productiva.
+- **Criterio de cierre:** textos publicados, aviso/aceptación comprobados, enlaces accesibles desde la app y funcionamiento de soporte verificado. Los controles y premios futuros requieren trabajo separado.
 
-### 7. Aviso de privacidad por notificaciones push
+### 7. Aviso de privacidad por push y Versus
 
-- **Versión preparada:** `privacy-2026-12-03`, vigente desde el 3 de diciembre de 2026; conserva la versión anterior en el historial indicado en el README.
-- **Verificado en `main` de mobile y API:** el registro de instalación se sincroniza incluso sin permiso de push; el token es de Expo; los estados de envío informan aceptación del proveedor, no entrega al teléfono. Se contrastaron preferencias, aperturas, borrado de cuenta y limpieza de registros.
-- **Falta:** comprobar la versión publicada en ambas URLs y, después, agregar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-03` en la API para presentar el aviso a usuarios existentes. Este repositorio no activa esa configuración ni verifica el despliegue de mobile/API.
-- **Criterio de cierre:** política publicada, API con la misma versión y aviso comprobado en una sesión existente. Es informativo; no exige una nueva aceptación de términos ni equivale a consentimiento publicitario.
+- **Versiones:** `privacy-2026-12-03` identifica la política de push ya publicada. `privacy-2026-12-03-versus` agrega visibilidad, estadísticas y conservación de Versus y registros de aceptación/avisos legales, sin quitar push. Ambas se conservan en el historial indicado en el README.
+- **Verificado en `main` de mobile y API:** registro de instalación incluso sin permiso de push, token de Expo, aceptación por el proveedor y aperturas; eliminación de cuenta y limpieza de registros. La limpieza de Versus conserva jugadas 30 días y desafíos 90 días desde el vencimiento, una vez finalizados; las estadísticas siguen ligadas a la cuenta.
+- **Falta:** después de publicar, desplegar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-03-versus` en la API. Este repositorio no activa esa configuración.
+- **Criterio de cierre:** política publicada, API con la misma versión y aviso comprobado en una sesión existente. El aviso de privacidad es informativo y no equivale a consentimiento publicitario.
 
 ## Puntos cerrados por los cambios incorporados en `main`
 

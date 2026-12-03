@@ -1,6 +1,6 @@
 # Política de privacidad de Daylo Games
 
-Versión: `privacy-2026-12-03`. Vigente desde el 3 de diciembre de 2026.
+Versión: `privacy-2026-12-03-versus`. Vigente desde el 3 de diciembre de 2026.
 
 ## 1. Quién trata tus datos
 
@@ -19,6 +19,8 @@ Para consultas de privacidad y solicitudes sobre tus datos: support@daylogames.c
 **Notificaciones.** Para gestionar las notificaciones, guardamos un identificador de instalación aleatorio creado por la app (no es un identificador del hardware ni el ID de publicidad), una credencial de instalación almacenada como hash en el servidor, el estado del permiso y de los canales de notificación, el idioma, la zona horaria, la plataforma y las versiones de la app, y tus preferencias de notificaciones. Estos datos se sincronizan aunque no hayas permitido las notificaciones. Si las permitís y tenés algún tipo activado, guardamos además un token de envío de Expo asociado a los servicios de Apple o Google para ese teléfono. También registramos los avisos generados, sus intentos de envío, si el servicio de envío los aceptó y si abriste un aviso desde la notificación. La aceptación por el servicio de envío no confirma que el aviso haya llegado a tu teléfono. El recordatorio diario, los avisos de amistad y las invitaciones a versus vienen activados en las preferencias de la app; su envío depende también del permiso del teléfono. Las novedades de Daylo (juegos, contenido, eventos u ofertas) solo te llegan si las activás. Podés cambiar cada tipo en **Perfil → Notificaciones**, o desactivarlas todas desde los ajustes de tu teléfono.
 
 **Partidas y progreso.** Guardamos partidas, tableros en curso, resultados enviados, tiempos, errores, pistas, días completados, rachas, experiencia, logros y desbloqueos para operar el juego, permitir reanudarlo y revisar resultados o posibles abusos.
+
+**Aceptación y avisos legales.** Guardamos la cuenta, la versión de los documentos, el idioma de la interfaz y del documento, la declaración de mayoría de edad y la fecha de aceptación de términos y comunidad. También guardamos la versión y la fecha de la constancia de aviso de privacidad. Estos registros permiten identificar qué documentos confirmaste y cuándo; no equivalen a consentimiento publicitario.
 
 **Economía y compras.** Guardamos saldo y movimientos de monedas/tokens, artículos obtenidos y datos de compras como producto, tienda, identificador de transacción, fechas, devoluciones y estado de suscripción. Los pagos los procesa la tienda correspondiente; la app no solicita tu número completo de tarjeta.
 
@@ -41,6 +43,7 @@ Usamos tus datos con estos fundamentos (Ley 25.326, art. 5):
 | Finalidad | Fundamento |
 | --- | --- |
 | Crear y operar tu cuenta, partidas, progreso, sincronización y funciones sociales | Es necesario para prestar el servicio que aceptás en los [Términos](terms.es.md). |
+| Registro de aceptación de términos y comunidad, y constancias de aviso de privacidad | Documentar las condiciones del servicio que aceptaste y los avisos que te mostramos, y atender consultas o reclamos sobre ellos. |
 | Compras, suscripciones, entrega de bienes, reembolsos y reclamos | Es necesario para cumplir el contrato de compra y atender los derechos que te da la ley de defensa del consumidor. |
 | Reportes, moderación y prevención de fraude y abuso | Es necesario para aplicar los Términos y las [Reglas de comunidad](community.es.md), que forman parte del servicio. |
 | Diagnóstico de fallos y seguridad | Es necesario para que el servicio funcione de forma estable y segura. Se limita a datos técnicos y al identificador de cuenta. |
@@ -56,6 +59,8 @@ Leer esta política no equivale a dar tu consentimiento.
 ## 4. Qué pueden ver otras personas
 
 Tu nombre elegido, código de amigo y avatar pueden ser visibles al interactuar con otros jugadores. Los amigos pueden ver información de progreso, racha, nivel o logros que muestre la función. Los miembros de tus grupos pueden ver tu participación y resultados de ranking.
+
+En Versus, los demás participantes pueden ver tu nombre, código de amigo, avatar y progreso de participación, y al cierre las posiciones, puntos y tiempos de los juegos resueltos que muestre la función. Los resultados también se utilizan para tus estadísticas de Versus y las comparaciones con amigos. Los bloqueos y la eliminación de cuenta pueden ocultar o retirar datos conforme al funcionamiento de esas funciones. Las condiciones del modo se explican en las [Reglas de Versus](versus.es.md).
 
 Los grupos se comparten mediante códigos; tratá sus códigos como invitaciones y compartilos con cuidado. Bloquear a alguien limita las interacciones y visibilidad entre ambas cuentas en las funciones que aplican ese control; no lo expulsa automáticamente de un grupo compartido ni oculta tu información a sus demás miembros.
 
@@ -110,7 +115,11 @@ Cuando eliminás tu cuenta, o cuando dejamos de necesitar ciertos registros, los
 
 | Datos | Plazo máximo | Para qué |
 | --- | --- | --- |
-| Datos de una cuenta eliminada: perfil, progreso, saldos, amistades, membresías en grupos, personalización, notificaciones (preferencias, instalaciones y avisos) e identidad de acceso | **5 días hábiles** desde que pedís la eliminación | Completar el proceso de eliminación. |
+| Datos de una cuenta eliminada: perfil, progreso, saldos, amistades, membresías en grupos, personalización, notificaciones (preferencias, instalaciones y avisos), registros de aceptación y avisos legales e identidad de acceso | **5 días hábiles** desde que pedís la eliminación | Completar el proceso de eliminación. |
+| Jugadas detalladas de Versus: inicio, estado, tiempos y controles de envíos inválidos | **30 días** desde el vencimiento del desafío, una vez finalizado | Verificar resultados y revisar incidencias. |
+| Desafíos Versus, participantes y clasificación final | **90 días** desde el vencimiento del desafío, una vez finalizado | Mantener el historial y revisar incidencias. El historial visible abarca 30 días y no equivale al plazo de borrado. |
+| Estadísticas acumuladas de Versus y comparaciones con amigos | Mientras conserves la cuenta; se borran con su eliminación | Mostrar tu historial estadístico y comparaciones. |
+| Registros de aceptación de términos y comunidad, y constancias de aviso de privacidad | Mientras conserves la cuenta; se borran con su eliminación | Identificar las versiones confirmadas y atender consultas o reclamos. |
 | Copias de seguridad | **30 días** desde la copia; se reemplazan solas | Recuperar el servicio ante fallas. Si una copia se restaura, volvemos a aplicar las eliminaciones ya pedidas. |
 | Registro mínimo de cada compra: tienda, número de pedido, producto, fecha e importe, sin perfil ni progreso | **5 años** desde la compra | Atender reclamos, devoluciones y contracargos durante los plazos de prescripción. |
 | Registro de solicitudes de acceso, corrección o eliminación: fecha, tipo, email de contacto y fechas de respuesta y de ejecución | **5 años** desde la solicitud | Demostrar que atendimos tus derechos en plazo. No incluye los datos eliminados. |
