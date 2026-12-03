@@ -6,7 +6,7 @@ La [propuesta de reglas de Versus](propuestas/versus/01-reglas-versus.es.md), su
 
 GitHub Pages publica el sitio en `https://daylogames.github.io/legal/`, y el sitio `daylo-web` (Cloudflare Worker) lo sirve también en `https://daylogames.com/legal/` mediante un proxy en `src/pages/legal/[...path].ts`. El flujo manual **Publish legal site** genera las páginas en `/es/`, conserva redirecciones desde las antiguas rutas `/borradores/es/` y compila el directorio `site/` con Jekyll.
 
-El [plan de modales legales para mobile](propuestas/versus/04-plan-modales-legales-mobile.es.md) distingue el primer inicio de los avisos por actualización; todavía no está implementado.
+El [plan de modales legales para mobile](propuestas/versus/04-plan-modales-legales-mobile.es.md) distingue el primer inicio de los avisos por actualización. Su base ya está incorporada en `main` de mobile y API; sigue pendiente la integración específica de las reglas de Versus.
 
 Para publicar, seleccionar **GitHub Actions** como fuente en **Settings → Pages** y ejecutar el flujo desde **Actions**. Las actualizaciones deben conservar las mismas URLs.
 

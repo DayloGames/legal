@@ -2,6 +2,8 @@
 
 Propuesta del 13 de noviembre de 2026. Alcance: plan de implementación; no se modificó mobile ni la API.
 
+**Estado revisado el 3 de diciembre de 2026:** la base del plan ya está incorporada en `main` de ambos repositorios: modal de primer inicio, `LegalUpdateHost`, conservación de la aceptación anterior y versiones/avisos de privacidad. Se conserva debajo la propuesta original como referencia. Esto no verifica su despliegue ni completa los enlaces y el control de aceptación específicos de Versus; esos puntos siguen en [la guía de lanzamiento](03-comunicacion-y-lanzamiento.es.md).
+
 ## 1. Primer inicio: cambiar solo la presentación
 
 En `src/legal/StartupAgreementGate.tsx`, reemplazar la pantalla completa por un modal con el estilo de los modales de Daylo y un fondo visual de carga, sin montar la app detrás. El fondo puede tener un indicador o skeleton decorativo; no inicia nuevas consultas.

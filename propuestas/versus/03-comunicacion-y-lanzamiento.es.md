@@ -1,6 +1,6 @@
 # Cómo comunicar y lanzar la actualización de términos de Versus
 
-Guía interna preparada el **9 de noviembre de 2026** y actualizada el **10 de noviembre de 2026** tras revisar nuevamente la API y la app. Los textos están listos para adaptar; las versiones, fechas y enlaces deben coincidir con lo efectivamente publicado. No se publicó ni se modificó la app como parte de esta propuesta.
+Guía interna preparada el **9 de noviembre de 2026**, con el cobro revisado el **10 de noviembre** y el flujo legal contrastado con `main` de API y mobile el **3 de diciembre de 2026**. Los textos están listos para adaptar; las versiones, fechas y enlaces deben coincidir con lo efectivamente publicado. No se publicó ni se modificó la app como parte de esta propuesta.
 
 ## 1. Publicación y aviso a usuarios de iOS y Android
 
@@ -42,7 +42,7 @@ La app ya muestra el precio junto a «Enviar versus» y abre una confirmación c
 
 Conservar la identidad de cuenta, fecha del servidor, versión exacta de términos y reglas, idioma y acción afirmativa. Mantener copia inmutable de cada versión y del resumen presentado; una URL cuyo contenido se reemplaza no basta para reconstruir qué se aceptó. Definir retención, acceso y tratamiento de estos registros en privacidad, minimizando los datos.
 
-La base existente permite registrar una aceptación por usuario y versión de términos/comunidad. No tiene una versión de reglas de Versus independiente. Se puede incorporar el anexo a una versión inmutable de términos o agregar un registro específico; en ambos casos hay que poder identificar qué texto se aceptó y cuándo. Idealmente, el desafío conserva la versión de reglas y, si se cobra, el precio confirmado.
+La base existente permite registrar una aceptación por usuario y versión de términos/comunidad, y un aviso de privacidad por separado. No tiene una versión de reglas de Versus independiente. Se puede incorporar el anexo a una versión inmutable de términos o agregar un registro específico; en ambos casos hay que poder identificar qué texto se aceptó y cuándo. Idealmente, el desafío conserva la versión de reglas y, si se cobra, el precio confirmado.
 
 Implementación de cobro comprobada en los repositorios locales el 10 de noviembre de 2026:
 
@@ -51,10 +51,10 @@ Implementación de cobro comprobada en los repositorios locales el 10 de noviemb
 - **Sin premios:** el cierre calcula clasificación y estadísticas, sin otorgar dinero, monedas, tokens u otras recompensas. El costo es por creación; no forma un pozo.
 - Hay pruebas unitarias del precio y el cobro al creador, y pruebas de integración que cubren invitados sin cobro, saldo insuficiente, reintentos y creaciones concurrentes. La presencia de esas pruebas no equivale a haber ejecutado la suite de integración ni a verificar producción.
 
-Puntos que siguen pendientes en el código local revisado:
+Estado del flujo legal en `main` al 3 de diciembre de 2026:
 
-- `daily-games-mobile/src/legal/StartupAgreementGate.tsx` deja entrar cuando existe una aceptación local, sin comprobar allí la versión nueva.
-- `src/legal/acceptanceSync.ts` detecta el cambio de versión y borra la aceptación local, pero el mensaje reaparece **en el siguiente inicio**. Cambiar solo `LEGAL_TERMS_VERSION` no demuestra que se aceptó antes de jugar en la sesión actual.
+- `daily-games-mobile/src/legal/StartupAgreementGate.tsx` muestra un modal solo en el primer inicio. `src/legal/acceptanceSync.ts` conserva la aceptación anterior y detecta versiones pendientes; `src/legal/LegalUpdateHost.tsx` presenta las actualizaciones sobre la app montada. La API también admite versiones y constancias de aviso de privacidad. El [plan de modales](04-plan-modales-legales-mobile.es.md) ya tiene esa base implementada.
+- Sigue pendiente verificar que la versión de términos que incorpore las reglas de Versus se acepte antes de crear o jugar, incluidos clientes anteriores y sesiones abiertas. Cambiar solo `LEGAL_TERMS_VERSION` no demuestra ese control específico.
 - La API registra la aceptación en `src/modules/legal/legal-acceptance.service.ts`; no se identificó en el flujo revisado de Versus una comprobación que impida crear o jugar sin aceptar la versión vigente. Implementar el control en el acceso a Versus, incluida la validación del servidor, antes de basar el lanzamiento en esa exigencia.
 - `src/legal/links.ts` todavía no incluye una página `versus`; agregar acceso desde Legal y desde crear/ver el desafío. Las reglas deben poder consultarse también antes de aceptar.
 
