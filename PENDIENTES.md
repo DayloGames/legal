@@ -9,7 +9,7 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 ### 1. Inventario real de proveedores y encargados
 
 - **Documento relacionado:** Política de privacidad, §5.
-- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, RevenueCat, Apple y Google; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
+- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, Meta, RevenueCat, Apple y Google; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
 - **Datos a reunir:** entidad legal, función, categorías de datos, región de procesamiento, plazo de retención, subencargados y enlace de privacidad.
 - **Criterio de cierre:** inventario contrastado contra producción y consolas, con enlaces y texto público corregidos si existen diferencias.
 
