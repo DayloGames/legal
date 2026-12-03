@@ -24,7 +24,7 @@ Para consultas de privacidad y solicitudes sobre tus datos: support@daylogames.c
 
 **Bloqueos y reportes.** Guardamos bloqueos y denuncias, incluyendo cuentas involucradas, razón, nombre denunciado al momento del reporte y la nota que decidas escribir. Evitá incluir información sensible o datos de otras personas que no sean necesarios.
 
-**Datos técnicos.** La conexión con nuestros servicios puede generar IP y metadatos de red, dispositivo y solicitudes. Los servicios de diagnóstico pueden recibir errores, información de rendimiento, registros técnicos e identificadores de cuenta. Los servicios publicitarios pueden procesar señales de dispositivo, identificadores y actividad publicitaria según tus preferencias y la configuración aplicable.
+**Datos técnicos.** La conexión con nuestros servicios puede generar IP y metadatos de red, dispositivo y solicitudes. Los servicios de diagnóstico pueden recibir errores, información de rendimiento, registros técnicos e identificadores de cuenta. Los servicios publicitarios pueden procesar señales de dispositivo, identificadores y actividad publicitaria según tus preferencias y la configuración aplicable. Para medir nuestras campañas de publicidad en Meta, la app informa a Meta la instalación y las aperturas de la app junto con datos del dispositivo y, si lo permitís, el identificador publicitario (sección 7).
 
 **Comentarios y reportes de anuncios.** Si nos escribís desde **Perfil → Enviar comentarios** o **Perfil → Reportar un anuncio**, guardamos el tipo de mensaje, lo que escribas, el email opcional que dejes para responderte, la versión de la app y la plataforma. Si reportás un anuncio, guardamos también el lugar de la app y el momento en que se mostró el último anuncio en tu dispositivo, para poder identificarlo con nuestro proveedor de publicidad.
 
@@ -32,7 +32,7 @@ Para consultas de privacidad y solicitudes sobre tus datos: support@daylogames.c
 
 ## 3. Para qué y con qué fundamento
 
-Usamos los datos para operar cuentas y partidas, sincronizar progreso, ofrecer funciones sociales, entregar bienes y beneficios, verificar compras y recompensas, atender solicitudes, prevenir fraude y abuso, y diagnosticar fallos. Si hay publicidad, usamos los datos correspondientes para servirla y gestionar sus preferencias.
+Usamos los datos para operar cuentas y partidas, sincronizar progreso, ofrecer funciones sociales, entregar bienes y beneficios, verificar compras y recompensas, atender solicitudes, prevenir fraude y abuso, y diagnosticar fallos. Si hay publicidad, usamos los datos correspondientes para servirla y gestionar sus preferencias. También medimos cuántas instalaciones generan nuestras propias campañas publicitarias.
 
 Usamos tus datos con estos fundamentos (Ley 25.326, art. 5):
 
@@ -44,6 +44,7 @@ Usamos tus datos con estos fundamentos (Ley 25.326, art. 5):
 | Diagnóstico de fallos y seguridad | Es necesario para que el servicio funcione de forma estable y segura. Se limita a datos técnicos y al identificador de cuenta. |
 | Anuncios no personalizados y anuncios con recompensa | Forman parte del servicio gratuito que aceptás en los Términos. |
 | Anuncios personalizados y seguimiento publicitario | Tu consentimiento, cuando corresponde pedirlo. Podés retirarlo cuando quieras (sección 7). |
+| Medición de nuestras campañas publicitarias en Meta | Tu consentimiento, cuando corresponde pedirlo. Podés limitarla o retirarla cuando quieras (sección 7). |
 | Atender solicitudes sobre tus datos y consultas de soporte | Cumplir obligaciones legales (Ley 25.326, arts. 14 a 16) y responder lo que nos pedís. |
 
 Leer esta política no equivale a dar tu consentimiento.
@@ -60,7 +61,7 @@ No mostramos tu email de acceso en los perfiles sociales de la app. Tampoco entr
 
 ## 5. Servicios que intervienen
 
-Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob y RevenueCat están confirmados para producción. Sus funciones principales son:
+Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob, Meta y RevenueCat están confirmados para producción. Sus funciones principales son:
 
 | Servicio | Función y datos principales |
 | --- | --- |
@@ -69,6 +70,7 @@ Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob y RevenueC
 | Cloudflare/R2 | Entrega y protección del tráfico y almacenamiento de recursos. |
 | Sentry | Diagnóstico de fallos, con datos técnicos e identificadores; las capturas de registros y rendimiento dependen de la configuración. |
 | Google AdMob y proveedores configurados | Publicidad y consentimiento; identificación de cuenta y verificación de recompensas de anuncios opcionales. |
+| Meta | Medición de nuestras campañas publicitarias en Facebook e Instagram: recibe la instalación y las aperturas de la app, datos técnicos del dispositivo, la dirección IP y, si lo permitís, el identificador publicitario. No recibe tu email, tu nombre ni tu actividad de juego. |
 | RevenueCat | Verificación y gestión de compras/suscripciones asociadas a tu identificador de cuenta. |
 | Apple y Google | Inicio de sesión y pagos mediante sus tiendas, bajo sus propias condiciones y políticas. |
 
@@ -85,6 +87,8 @@ La app puede mostrar anuncios entre partidas y ofrecer anuncios voluntarios a ca
 Al abrir la app, el SDK de Google para anuncios (User Messaging Platform) determina si en tu región corresponde pedirte consentimiento para anuncios personalizados. Si corresponde, te muestra un formulario para aceptar o rechazar, separado de las condiciones de uso. Rechazar no te impide usar la app: los anuncios se muestran sin personalizar.
 
 En iOS, el identificador publicitario solo se usa si lo autorizás en el aviso de Apple (App Tracking Transparency). Podés cambiar esa decisión en **Ajustes → Privacidad y seguridad → Rastreo** del iPhone. En Android podés restablecer o eliminar el ID de publicidad desde los ajustes del dispositivo.
+
+**Medición de campañas en Meta.** Cuando la app puede mostrar anuncios según tus preferencias, el SDK de Meta le informa la instalación y las aperturas de la app. Meta usa esa información para saber si la instalación vino de un anuncio nuestro en Facebook o Instagram, y para mostrarnos resultados agregados de nuestras campañas. En iOS, si no autorizás el rastreo, Meta mide sin el identificador publicitario y con resultados agregados. Podés limitar esta medición rechazando el rastreo en iOS, eliminando el ID de publicidad en Android o desde la configuración de anuncios de tu cuenta de Meta. Meta trata esos datos también según su propia [política de privacidad](https://www.facebook.com/privacy/policy/).
 
 Los anuncios los proveen terceros. Podés reportar un anuncio inapropiado desde **Perfil → Reportar un anuncio**; el menú propio del anuncio (ícono «i») envía tu opinión a Google, no a nosotros.
 
