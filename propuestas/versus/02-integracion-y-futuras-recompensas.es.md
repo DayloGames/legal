@@ -1,5 +1,7 @@
 # Integración de Versus en los documentos generales y futuras recompensas
 
+**Estado al 3 de diciembre de 2026:** las cláusulas sobre la versión sin premios se incorporaron a términos, compras y privacidad, junto con las [reglas vigentes de Versus](../../documents/es/versus.es.md). La plantilla de recompensas futuras sigue sin vigencia.
+
 **BORRADOR interno — no vigente.** Preparado el 9 de noviembre de 2026 y actualizado el 10 de noviembre de 2026 tras comprobar el cobro de 30 tokens al creador. Acompaña a [las reglas propuestas](01-reglas-versus.es.md). Las cláusulas siguientes son textos para integrar; las instrucciones editoriales no deben publicarse. No modificar la fecha vigente hasta fijar el lanzamiento.
 
 ## 1. Términos generales: incorporación del anexo

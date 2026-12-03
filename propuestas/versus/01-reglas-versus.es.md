@@ -1,5 +1,7 @@
 # Reglas del modo Versus de Daylo Games
 
+**Referencia histórica:** esta propuesta se incorporó al [documento vigente de Versus](../../documents/es/versus.es.md) el 3 de diciembre de 2026. Mantener futuros cambios en ese documento.
+
 **BORRADOR de trabajo — no vigente.** Preparado el 9 de noviembre de 2026 y actualizado el 10 de noviembre de 2026 tras revisar nuevamente la API y la app, para el lanzamiento en Argentina. Antes de publicarlo: completar fecha y versión, contrastar con la versión de producción y revisar jurídicamente. Las notas entre corchetes son instrucciones internas y deben eliminarse del texto público.
 
 Versión propuesta: `versus-v1`. Vigentes desde: **[FECHA DE ENTRADA EN VIGENCIA]**.

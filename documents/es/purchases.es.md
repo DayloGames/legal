@@ -1,6 +1,6 @@
 # Compras, suscripciones y recompensas
 
-Vigentes desde el 26 de octubre de 2026. Anexo de los [Términos de uso](terms.es.md) de Daylo Games.
+Versión: `purchases-2026-12-03`. Vigentes desde el 3 de diciembre de 2026. Anexo de los [Términos de uso](terms.es.md) de Daylo Games.
 
 ## 1. Pago y entrega
 
@@ -11,7 +11,7 @@ La compra se aplica a tu cuenta de juego después de su validación. Si la tiend
 ## 2. Monedas y tokens
 
 - **Monedas:** sirven para pistas y artículos de personalización según la oferta disponible.
-- **Tokens:** sirven para abrir días anteriores y etapas de desafíos, según los requisitos de progreso.
+- **Tokens:** sirven para abrir días anteriores y etapas de desafíos, según los requisitos de progreso, y para crear desafíos Versus. Crear un Versus cuesta **30 tokens por desafío**, únicamente para quien lo crea. La app muestra el costo y pide confirmación antes de descontarlo. El gasto no se redistribuye entre participantes; los invitados juegan sin gastar tokens. Si el desafío no llega a crearse, no se realiza el cobro. Versus no entrega premios ni recompensas por participar o ganar. Consultá las [Reglas del modo Versus](versus.es.md), incluido el tratamiento de fallas y reclamos.
 
 Ambas pueden obtenerse mediante actividades/recompensas y packs de compra cuando están disponibles. La cantidad y el precio de cada pack se muestran antes de pagar. Son dos saldos diferentes; no existe conversión entre ellos.
 
@@ -38,7 +38,7 @@ Las suscripciones pueden incluir una **oferta introductoria** para quienes se su
 
 Antes de suscribirte, la app muestra el precio de la oferta, cuánto dura y el precio regular que se cobra después, tal como los informa la tienda.
 
-Las suscripciones no incluyen una asignación recurrente de monedas/tokens salvo que una oferta específica lo indique.
+Las suscripciones no incluyen una asignación recurrente de monedas/tokens salvo que una oferta específica lo indique. Calm y Pro no eximen del costo de creación de Versus, salvo que una oferta lo indique expresamente.
 
 ## 4. Renovación y cancelación
 
