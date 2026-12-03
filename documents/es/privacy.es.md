@@ -1,6 +1,6 @@
 # Política de privacidad de Daylo Games
 
-Vigente desde el 26 de octubre de 2026.
+Versión: `privacy-2026-12-03`. Vigente desde el 3 de diciembre de 2026.
 
 ## 1. Quién trata tus datos
 
@@ -16,7 +16,7 @@ Para consultas de privacidad y solicitudes sobre tus datos: support@daylogames.c
 
 **Perfil y preferencias.** Guardamos el nombre de usuario que elegís, tu código de amigo, avatar y artículos seleccionados, idioma, tema y datos de configuración necesarios para sincronizar preferencias. Usamos la zona horaria del dispositivo para organizar días y rachas; esto no requiere ubicación GPS.
 
-**Notificaciones.** Si permitís las notificaciones en tu teléfono, guardamos un token de envío que generan Apple o Google para ese teléfono, un identificador de instalación aleatorio creado por la app (no es un identificador del hardware ni el ID de publicidad), el estado del permiso, el idioma, la zona horaria y la versión de la app, y tus preferencias de notificaciones. También registramos qué avisos te enviamos, si llegaron y si los abriste. El recordatorio diario, los avisos de amistad y las invitaciones a versus vienen activados; las novedades de Daylo (juegos, contenido, eventos u ofertas) solo te llegan si las activás. Podés cambiar cada tipo en **Perfil → Notificaciones**, o desactivarlas todas desde los ajustes de tu teléfono.
+**Notificaciones.** Para gestionar las notificaciones, guardamos un identificador de instalación aleatorio creado por la app (no es un identificador del hardware ni el ID de publicidad), una credencial de instalación almacenada como hash en el servidor, el estado del permiso y de los canales de notificación, el idioma, la zona horaria, la plataforma y las versiones de la app, y tus preferencias de notificaciones. Estos datos se sincronizan aunque no hayas permitido las notificaciones. Si las permitís y tenés algún tipo activado, guardamos además un token de envío de Expo asociado a los servicios de Apple o Google para ese teléfono. También registramos los avisos generados, sus intentos de envío, si el servicio de envío los aceptó y si abriste un aviso desde la notificación. La aceptación por el servicio de envío no confirma que el aviso haya llegado a tu teléfono. El recordatorio diario, los avisos de amistad y las invitaciones a versus vienen activados en las preferencias de la app; su envío depende también del permiso del teléfono. Las novedades de Daylo (juegos, contenido, eventos u ofertas) solo te llegan si las activás. Podés cambiar cada tipo en **Perfil → Notificaciones**, o desactivarlas todas desde los ajustes de tu teléfono.
 
 **Partidas y progreso.** Guardamos partidas, tableros en curso, resultados enviados, tiempos, errores, pistas, días completados, rachas, experiencia, logros y desbloqueos para operar el juego, permitir reanudarlo y revisar resultados o posibles abusos.
 
@@ -45,6 +45,7 @@ Usamos tus datos con estos fundamentos (Ley 25.326, art. 5):
 | Reportes, moderación y prevención de fraude y abuso | Es necesario para aplicar los Términos y las [Reglas de comunidad](community.es.md), que forman parte del servicio. |
 | Diagnóstico de fallos y seguridad | Es necesario para que el servicio funcione de forma estable y segura. Se limita a datos técnicos y al identificador de cuenta. |
 | Anuncios no personalizados y anuncios con recompensa | Forman parte del servicio gratuito que aceptás en los Términos. |
+| Gestión de permisos, instalaciones y preferencias de notificaciones | Es necesario para guardar tus elecciones, asociarlas al teléfono y evitar envíos cuando no los permitís. |
 | Recordatorio diario y avisos de amistad y versus | Es necesario para prestar las funciones del servicio que aceptás en los Términos, si permitiste las notificaciones en tu teléfono. Podés desactivarlos cuando quieras. |
 | Notificaciones de novedades, eventos y ofertas de Daylo | Tu consentimiento, que das al activarlas en **Perfil → Notificaciones**. Podés retirarlo cuando quieras desde el mismo lugar. |
 | Anuncios personalizados y seguimiento publicitario | Tu consentimiento, cuando corresponde pedirlo. Podés retirarlo cuando quieras (sección 7). |
@@ -66,7 +67,7 @@ No mostramos tu email de acceso en los perfiles sociales de la app. Tampoco entr
 
 ## 5. Servicios que intervienen
 
-Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob y RevenueCat están confirmados para producción. Sus funciones principales son:
+Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob, RevenueCat y Expo intervienen en el servicio. Sus funciones principales son:
 
 | Servicio | Función y datos principales |
 | --- | --- |
@@ -77,7 +78,7 @@ Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob y RevenueC
 | Google AdMob y proveedores configurados | Publicidad y consentimiento; identificación de cuenta y verificación de recompensas de anuncios opcionales. |
 | RevenueCat | Verificación y gestión de compras/suscripciones asociadas a tu identificador de cuenta. |
 | Apple y Google | Inicio de sesión y pagos mediante sus tiendas, bajo sus propias condiciones y políticas. También entregan las notificaciones a tu teléfono (Apple Push Notification service y Firebase Cloud Messaging). |
-| Expo (650 Industries) | Envío de notificaciones: recibe el token de envío y el contenido de cada aviso, que puede incluir el nombre de usuario de quien lo originó, y lo entrega a Apple o Google. |
+| Expo (650 Industries) | Envío de notificaciones: recibe el token de envío, el contenido de cada aviso y los datos para abrir su destino en la app. Pueden incluir el nombre y código de amigo de quien lo originó, el identificador del desafío o datos de tu racha. Lo entrega a Apple o Google. |
 
 El sitio de documentación legal se aloja en **GitHub Pages**. GitHub registra la dirección IP de visitantes por motivos de seguridad, incluso si no iniciaron sesión en GitHub. Podés consultar [información del servicio y tratamiento del tráfico](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
 
@@ -116,10 +117,10 @@ Cuando eliminás tu cuenta, o cuando dejamos de necesitar ciertos registros, los
 | Reportes de otros jugadores y de grupos | **6 meses** desde que se reciben | Detectar reincidencia y atender pedidos de revisión. |
 | Registro de una vinculación entre una cuenta de invitado y otra existente | **30 días** desde que se completa | Completar la operación y evitar abusos del programa de referidos. |
 | Comentarios y reportes de anuncios enviados desde la app | **1 año** desde el envío | Revisar el problema y responderte. |
-| Registro de envío de cada notificación: entrega, intentos y respuesta de los servicios de envío | **30 días** desde que termina el envío | Reintentar, evitar duplicados y diagnosticar fallas de entrega. |
-| Contenido personal de cada notificación, como el nombre de quien la originó | **30 días** desde la notificación | Armar el aviso y reintentarlo. |
-| Registro mínimo de cada notificación, sin contenido: tipo y clave para no repetirla | **90 días** desde la notificación, o desde el cierre de la campaña | Evitar avisos duplicados. |
-| Instalación para notificaciones de un teléfono sin uso: token, identificador y estado del permiso | Se desactiva a los **90 días** sin uso y se borra a los **180 días** | Dejar de enviar a teléfonos que ya no usan la app. |
+| Registro de envío de cada notificación: estado, intentos, respuesta de los servicios de envío y apertura | **30 días** desde el último cambio del registro de un envío finalizado, incluida su apertura si se registra después | Reintentar, evitar duplicados y diagnosticar fallas de entrega. |
+| Parámetros personales del texto de cada notificación, como el nombre de quien la originó | **30 días** desde la notificación, una vez procesada o finalizada | Armar el aviso y reintentarlo. |
+| Registro mínimo de cada notificación, sin el texto del aviso: tipo, identificadores de las cuentas y del recurso relacionado, y clave para no repetirla | **90 días** desde la notificación, o desde el cierre de la campaña | Evitar avisos duplicados. |
+| Instalación para notificaciones de un teléfono sin uso: token, identificador, hash de la credencial, estado del permiso y demás datos de instalación | Se desactiva a los **90 días** sin uso y se borra a los **180 días** | Dejar de enviar a teléfonos que ya no usan la app. |
 | Emails de soporte | **1 año** desde que se cierra la consulta | Seguir consultas y reclamos. Si hay un reclamo de compra pendiente, hasta que se resuelva. |
 
 Podemos conservar datos por más tiempo solo cuando una ley nos lo exija, para atender un requerimiento de una autoridad competente o para ejercer o defender derechos en un reclamo en curso, y únicamente mientras dure esa necesidad.

@@ -10,4 +10,6 @@ El [plan de modales legales para mobile](propuestas/versus/04-plan-modales-legal
 
 Para publicar, seleccionar **GitHub Actions** como fuente en **Settings → Pages** y ejecutar el flujo desde **Actions**. Las actualizaciones deben conservar las mismas URLs.
 
+La actualización de privacidad por notificaciones push se identifica como `privacy-2026-12-03`, vigente desde el 3 de diciembre de 2026. La [versión anterior del 26 de octubre](https://github.com/DayloGames/legal/blob/036aba72cd897cdfcfaddb029ebace0bc13c3d89/documents/es/privacy.es.md) se conserva en el historial. Para activar el aviso dentro de la app, publicar primero la política y después agregar su fecha/resumen a `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-03` en la API; mergear o publicar este repositorio no cambia esa configuración.
+
 Si se agrega una página mantenida manualmente en `site/es/<ruta>/index.md` o `site/en/<ruta>/index.md`, debe usar `layout: default` y no incluir `generated_page: true`; el generador la preservará. El seguimiento de información y verificaciones todavía necesarias está en [`PENDIENTES.md`](PENDIENTES.md) y no forma parte del sitio publicado.

@@ -48,6 +48,13 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 - **Documentos relacionados:** términos, compras por el costo de creación, privacidad por visibilidad/estadísticas y retención, y nuevo anexo Versus. Fijar fecha y versiones, archivar textos anteriores, contrastar con el despliegue y revisar el encuadre legal antes de publicar.
 - **Criterio de cierre:** mecánica, costo, soporte para correcciones/restituciones, reglas publicadas, enlaces, aceptación registrada y comunicación de tiendas coincidentes con el lanzamiento. Los premios o un pozo futuro requieren una revisión nueva.
 
+### 7. Aviso de privacidad por notificaciones push
+
+- **Versión preparada:** `privacy-2026-12-03`, vigente desde el 3 de diciembre de 2026; conserva la versión anterior en el historial indicado en el README.
+- **Verificado en `main` de mobile y API:** el registro de instalación se sincroniza incluso sin permiso de push; el token es de Expo; los estados de envío informan aceptación del proveedor, no entrega al teléfono. Se contrastaron preferencias, aperturas, borrado de cuenta y limpieza de registros.
+- **Falta:** comprobar la versión publicada en ambas URLs y, después, agregar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-03` en la API para presentar el aviso a usuarios existentes. Este repositorio no activa esa configuración ni verifica el despliegue de mobile/API.
+- **Criterio de cierre:** política publicada, API con la misma versión y aviso comprobado en una sesión existente. Es informativo; no exige una nueva aceptación de términos ni equivale a consentimiento publicitario.
+
 ## Puntos cerrados por los cambios incorporados en `main`
 
 Los PR #4 y #5 completaron o documentaron bases jurídicas, consentimiento publicitario y ATT, control de edad, aceptación de términos, eliminación de cuentas invitadas, verificación de titularidad, exportación de datos, colisión de cuentas, ofertas y cancelaciones, reportes de jugadores/grupos/anuncios, catálogo de Picture Cross, listas de palabras y avisos de software de código abierto. Esos puntos se retiraron del seguimiento activo al resolver el conflicto con `main`.
