@@ -1,6 +1,6 @@
 # Política de privacidad de Daylo Games
 
-Versión: `privacy-2026-12-03-versus`. Vigente desde el 3 de diciembre de 2026.
+Versión: `privacy-2026-12-10`. Vigente desde el 10 de diciembre de 2026.
 
 ## 1. Quién trata tus datos
 
