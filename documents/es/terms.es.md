@@ -1,12 +1,12 @@
 # Términos de uso de Daylo Games
 
-Vigentes desde el 26 de octubre de 2026.
+Versión: `terms-2026-12-03`. Vigentes desde el 3 de diciembre de 2026.
 
 ## 1. El servicio y su responsable
 
 Daylo Games ofrece juegos de lógica y palabras con partidas diarias, desafíos, progreso, personalización y funciones sociales. El servicio es prestado por **Guido Tomas Botta**, persona física en **Argentina**, con domicilio de contacto en **Calle 152 6352, Oficina 314 Downtown, B1886 Guillermo Enrique Hudson, provincia de Buenos Aires, Argentina**. Podés contactarnos mediante [Soporte](support.es.md).
 
-Estos términos incorporan las [Reglas de comunidad](community.es.md) y las [Condiciones de compras y suscripciones](purchases.es.md). La [Política de privacidad](privacy.es.md) explica el tratamiento de datos.
+Estos términos incorporan las [Reglas de comunidad](community.es.md), las [Condiciones de compras y suscripciones](purchases.es.md) y las [Reglas del modo Versus](versus.es.md). La [Política de privacidad](privacy.es.md) explica el tratamiento de datos.
 
 Al abrir la app por primera vez, la app te pide declarar que tenés 18 años o más y aceptar estos términos antes de usarla.
 
@@ -32,6 +32,8 @@ No uses scripts, modificaciones, explotación de errores, cuentas falsas o manip
 
 Una posición en un ranking, experiencia o logro no da derecho a dinero ni a un premio económico externo al juego.
 
+**Modo Versus.** Daylo ofrece desafíos competitivos entre amigos sujetos a las [Reglas del modo Versus](versus.es.md), donde se explican la participación, el costo de creación, el plazo, la puntuación, los empates, las incidencias y el juego limpio. Crear un desafío cuesta **30 tokens**, solo para quien lo crea; los invitados juegan gratis. La app muestra el precio y pide confirmación antes de crear. Versus no entrega premios ni recompensas por participar o ganar y no forma un pozo entre jugadores. Sus puntos, posiciones y estadísticas son registros competitivos y no equivalen a monedas, tokens ni premios. La publicación de una nueva versión de estas reglas no modifica retroactivamente las condiciones de un desafío ya creado, sin perjuicio de correcciones justificadas por fallas o fraude y de tus derechos legales.
+
 ## 5. Contenido y comunidad
 
 Los nombres de usuario y grupos deben cumplir las reglas de comunidad. No incluyas datos personales innecesarios, amenazas, odio, contenido sexual inapropiado, spam ni suplantación. No publiques contenido sobre el que no tengas derechos.
@@ -42,7 +44,9 @@ Los mecanismos de reporte y bloqueo tienen efectos diferentes: reportar solicita
 
 ## 6. Bienes digitales, suscripciones y anuncios
 
-Las monedas y tokens sirven exclusivamente dentro del juego. No son depósitos, criptomonedas ni instrumentos de inversión, y no hay función para retirarlos, transferirlos entre jugadores o convertirlos en dinero.
+Las **monedas** y los **tokens** son dos bienes virtuales distintos para usar exclusivamente dentro de Daylo Games, según las funciones y precios informados antes de cada operación. Las monedas sirven para pistas y personalización; los tokens, para los accesos y funciones identificados en la app y en las Condiciones de compras. No existe conversión entre ambos saldos. No son depósitos, criptomonedas ni instrumentos de inversión; no otorgan un derecho de rescate por dinero, bienes físicos, tarjetas de regalo ni otros premios o beneficios externos. No se transfieren entre jugadores y no se autoriza su venta o intercambio fuera del servicio. Esto no elimina tus derechos a una devolución o reparación cuando corresponda por una compra o falla del servicio.
+
+Podemos otorgar saldos conforme a promociones informadas, consumirlos al confirmar funciones que los requieran y corregir movimientos duplicados, errores comprobados, fraude o reembolsos de tienda, con información y posibilidad de revisión cuando corresponda. No podemos descontarlos arbitrariamente ni modificar retroactivamente una compra. **Las monedas y tokens no vencen por el paso del tiempo ni por inactividad mientras se conserve la cuenta**. La pérdida de acceso, la eliminación y las compras se rigen por las condiciones específicas y los derechos legales aplicables.
 
 Las compras, beneficios, renovaciones y solicitudes de reembolso se rigen por el [anexo comercial](purchases.es.md), las condiciones informadas al comprar y las reglas de la tienda, respetando tus derechos legales.
 
