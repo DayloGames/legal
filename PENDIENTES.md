@@ -9,7 +9,7 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 ### 1. Inventario real de proveedores y encargados
 
 - **Documento relacionado:** Política de privacidad, §5.
-- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, RevenueCat, Apple y Google, y de Expo (650 Industries) para el envío de notificaciones push, junto con Apple Push Notification service y Firebase Cloud Messaging; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
+- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, Meta, RevenueCat, Apple y Google, y de Expo (650 Industries) para el envío de notificaciones push, junto con Apple Push Notification service y Firebase Cloud Messaging; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
 - **Datos a reunir:** entidad legal, función, categorías de datos, región de procesamiento, plazo de retención, subencargados y enlace de privacidad.
 - **Criterio de cierre:** inventario contrastado contra producción y consolas, con enlaces y texto público corregidos si existen diferencias.
 
@@ -49,9 +49,9 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 
 ### 7. Aviso de privacidad por push y Versus
 
-- **Versiones:** `privacy-2026-12-03` identifica la política de push ya publicada. `privacy-2026-12-03-versus` agrega visibilidad, estadísticas y conservación de Versus y registros de aceptación/avisos legales, sin quitar push. Ambas se conservan en el historial indicado en el README.
+- **Versiones:** `privacy-2026-12-03` identifica la política de push ya publicada. `privacy-2026-12-03-versus` agrega visibilidad, estadísticas y conservación de Versus y registros de aceptación/avisos legales, sin quitar push. `privacy-2026-12-10` agrega la medición de campañas publicitarias en Meta. Las anteriores se conservan en el historial indicado en el README.
 - **Verificado en `main` de mobile y API:** registro de instalación incluso sin permiso de push, token de Expo, aceptación por el proveedor y aperturas; eliminación de cuenta y limpieza de registros. La limpieza de Versus conserva jugadas 30 días y desafíos 90 días desde el vencimiento, una vez finalizados; las estadísticas siguen ligadas a la cuenta.
-- **Falta:** después de publicar, desplegar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-03-versus` en la API. Este repositorio no activa esa configuración.
+- **Falta:** después de publicar, desplegar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-10` en la API. Este repositorio no activa esa configuración.
 - **Criterio de cierre:** política publicada, API con la misma versión y aviso comprobado en una sesión existente. El aviso de privacidad es informativo y no equivale a consentimiento publicitario.
 
 ## Puntos cerrados por los cambios incorporados en `main`
