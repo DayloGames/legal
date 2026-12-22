@@ -2,14 +2,14 @@
 
 Este archivo reúne las verificaciones y los datos que todavía faltan. No se copia al directorio `site/` ni se publica en el sitio legal. Quitar los avisos de los documentos públicos no significa que estos puntos estén resueltos.
 
-Última revisión: 3 de diciembre de 2026.
+Última revisión: 22 de diciembre de 2026.
 
 ## Prioridad alta — privacidad y operación
 
 ### 1. Inventario real de proveedores y encargados
 
 - **Documento relacionado:** Política de privacidad, §5.
-- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, AdMob, Meta, RevenueCat, Apple y Google, y de Expo (650 Industries) para el envío de notificaciones push, junto con Apple Push Notification service y Firebase Cloud Messaging; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
+- **Falta:** confirmar los servicios activos y la configuración efectiva de Supabase, Render, Cloudflare/R2, Sentry, PostHog, AdMob, Meta, RevenueCat, Apple y Google, y de Expo (650 Industries) para el envío de notificaciones push, junto con Apple Push Notification service y Firebase Cloud Messaging; identificar partners publicitarios, entidades contratadas y cualquier proveedor usado para soporte.
 - **Datos a reunir:** entidad legal, función, categorías de datos, región de procesamiento, plazo de retención, subencargados y enlace de privacidad.
 - **Criterio de cierre:** inventario contrastado contra producción y consolas, con enlaces y texto público corregidos si existen diferencias.
 
@@ -22,7 +22,7 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 ### 3. Retención de registros técnicos y datos de proveedores
 
 - **Documento relacionado:** Política de privacidad, §9.
-- **Falta:** obtener y documentar la retención efectiva de registros técnicos de Sentry, Render y Cloudflare, además de cualquier otro proveedor confirmado.
+- **Falta:** obtener y documentar la retención efectiva de registros técnicos de Sentry, Render y Cloudflare y de los datos de uso en PostHog (depende del plan contratado; la política todavía no indica un plazo), además de cualquier otro proveedor confirmado.
 - **También verificar:** que la configuración real y los planes contratados coincidan con esos plazos y que los procesos de eliminación alcancen los datos que corresponda borrar en terceros.
 - **Criterio de cierre:** tabla de retención por proveedor y categoría, configuración comprobada y texto público actualizado con cualquier plazo relevante.
 
@@ -51,8 +51,15 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 
 - **Versiones:** `privacy-2026-12-03` identifica la política de push ya publicada. `privacy-2026-12-03-versus` agrega visibilidad, estadísticas y conservación de Versus y registros de aceptación/avisos legales, sin quitar push. `privacy-2026-12-10` agrega la medición de campañas publicitarias en Meta. Las anteriores se conservan en el historial indicado en el README.
 - **Verificado en `main` de mobile y API:** registro de instalación incluso sin permiso de push, token de Expo, aceptación por el proveedor y aperturas; eliminación de cuenta y limpieza de registros. La limpieza de Versus conserva jugadas 30 días y desafíos 90 días desde el vencimiento, una vez finalizados; las estadísticas siguen ligadas a la cuenta.
-- **Falta:** después de publicar, desplegar fecha/resumen en `LEGAL_RELEASES` y configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-10` en la API. Este repositorio no activa esa configuración.
+- **Falta:** después de publicar, desplegar fecha/resumen en `LEGAL_RELEASES` y configurar en la API la versión de privacidad vigente (ver punto 8). Este repositorio no activa esa configuración.
 - **Criterio de cierre:** política publicada, API con la misma versión y aviso comprobado en una sesión existente. El aviso de privacidad es informativo y no equivale a consentimiento publicitario.
+
+### 8. Medición del uso de la app con PostHog
+
+- **Versión:** `privacy-2026-12-22` agrega la medición, el proveedor y cómo desactivarla. El código de mobile usa el servicio de la Unión Europea, un identificador aleatorio por instalación, sin identificador de cuenta y sin ubicación por IP.
+- **Falta:** que una persona profesional valide el fundamento elegido (mejora del servicio, activada por defecto y con opción de desactivarla) y la conservación de estos datos cuando se elimina la cuenta; aceptar el acuerdo de tratamiento de datos de PostHog; informar el plazo de retención en §9; y activar en PostHog el descarte de la dirección IP.
+- **También falta:** agregar la versión a `LEGAL_RELEASES`, configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-22` en la API y actualizar los formularios de Google Play y App Store antes de publicar un build con la clave de PostHog.
+- **Criterio de cierre:** política publicada antes del primer build con medición, plazo de retención informado y formularios de las tiendas actualizados.
 
 ## Puntos cerrados por los cambios incorporados en `main`
 
