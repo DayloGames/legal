@@ -1,6 +1,6 @@
 # Política de privacidad de Daylo Games
 
-Versión: `privacy-2026-12-22`. Vigente desde el 22 de diciembre de 2026.
+Versión: `privacy-2026-12-23`. Vigente desde el 23 de diciembre de 2026.
 
 ## 1. Quién trata tus datos
 
@@ -140,13 +140,14 @@ Cuando eliminás tu cuenta, o cuando dejamos de necesitar ciertos registros, los
 | Parámetros personales del texto de cada notificación, como el nombre de quien la originó | **30 días** desde la notificación, una vez procesada o finalizada | Armar el aviso y reintentarlo. |
 | Registro mínimo de cada notificación, sin el texto del aviso: tipo, identificadores de las cuentas y del recurso relacionado, y clave para no repetirla | **90 días** desde la notificación, o desde el cierre de la campaña | Evitar avisos duplicados. |
 | Instalación para notificaciones de un teléfono sin uso: token, identificador, hash de la credencial, estado del permiso y demás datos de instalación | Se desactiva a los **90 días** sin uso y se borra a los **180 días** | Dejar de enviar a teléfonos que ya no usan la app. |
+| Datos de medición del uso de la app en PostHog | **1 año** desde que se registran; después vencen y PostHog los elimina según sus propios procesos | Comparar el uso en el tiempo y decidir mejoras. |
 | Emails de soporte | **1 año** desde que se cierra la consulta | Seguir consultas y reclamos. Si hay un reclamo de compra pendiente, hasta que se resuelva. |
 
 Podemos conservar datos por más tiempo solo cuando una ley nos lo exija, para atender un requerimiento de una autoridad competente o para ejercer o defender derechos en un reclamo en curso, y únicamente mientras dure esa necesidad.
 
-Una limpieza automática diaria borra cada categoría al vencer su plazo.
+En nuestros sistemas, una limpieza automática diaria borra cada categoría al vencer su plazo.
 
-Los datos de medición del uso de la app no están vinculados a tu cuenta. Por eso no podemos ubicarlos a partir de ella y no se borran al eliminarla. Podés detener la medición en cualquier momento desde el Perfil.
+Los datos de medición del uso de la app no están vinculados a tu cuenta. Por eso no podemos ubicarlos a partir de ella y no se borran al eliminarla, sino al vencer el plazo de la tabla. Podés detener la medición en cualquier momento desde el Perfil.
 
 Consultá [Eliminación de cuenta](delete-account.es.md) para los pasos y efectos sobre progreso y compras.
 

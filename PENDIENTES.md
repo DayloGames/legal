@@ -2,7 +2,7 @@
 
 Este archivo reúne las verificaciones y los datos que todavía faltan. No se copia al directorio `site/` ni se publica en el sitio legal. Quitar los avisos de los documentos públicos no significa que estos puntos estén resueltos.
 
-Última revisión: 22 de diciembre de 2026.
+Última revisión: 23 de diciembre de 2026.
 
 ## Prioridad alta — privacidad y operación
 
@@ -22,7 +22,7 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 ### 3. Retención de registros técnicos y datos de proveedores
 
 - **Documento relacionado:** Política de privacidad, §9.
-- **Falta:** obtener y documentar la retención efectiva de registros técnicos de Sentry, Render y Cloudflare y de los datos de uso en PostHog (depende del plan contratado; la política todavía no indica un plazo), además de cualquier otro proveedor confirmado.
+- **Falta:** obtener y documentar la retención efectiva de registros técnicos de Sentry, Render y Cloudflare, además de cualquier otro proveedor confirmado.
 - **También verificar:** que la configuración real y los planes contratados coincidan con esos plazos y que los procesos de eliminación alcancen los datos que corresponda borrar en terceros.
 - **Criterio de cierre:** tabla de retención por proveedor y categoría, configuración comprobada y texto público actualizado con cualquier plazo relevante.
 
@@ -56,10 +56,11 @@ Este archivo reúne las verificaciones y los datos que todavía faltan. No se co
 
 ### 8. Medición del uso de la app con PostHog
 
-- **Versión:** `privacy-2026-12-22` agrega la medición, el proveedor y cómo desactivarla. El código de mobile usa el servicio de la Unión Europea, un identificador aleatorio por instalación, sin identificador de cuenta y sin ubicación por IP.
-- **Falta:** que una persona profesional valide el fundamento elegido (mejora del servicio, activada por defecto y con opción de desactivarla) y la conservación de estos datos cuando se elimina la cuenta; aceptar el acuerdo de tratamiento de datos de PostHog; informar el plazo de retención en §9; y activar en PostHog el descarte de la dirección IP.
-- **También falta:** agregar la versión a `LEGAL_RELEASES`, configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-22` en la API y actualizar los formularios de Google Play y App Store antes de publicar un build con la clave de PostHog.
-- **Criterio de cierre:** política publicada antes del primer build con medición, plazo de retención informado y formularios de las tiendas actualizados.
+- **Versión:** `privacy-2026-12-23` agrega la medición, el proveedor y cómo desactivarla. El código de mobile usa el servicio de la Unión Europea, un identificador aleatorio por instalación, sin identificador de cuenta y sin ubicación por IP.
+- **Falta:** que una persona profesional valide el fundamento elegido (mejora del servicio, activada por defecto y con opción de desactivarla) y la conservación de estos datos cuando se elimina la cuenta; aceptar el acuerdo de tratamiento de datos de PostHog; y activar en PostHog el descarte de la dirección IP.
+- **Retención:** §9 informa 1 año, el plazo fijo del plan gratuito de PostHog ([documentación](https://posthog.com/docs/data/events-retention)). Los planes pagos tienen otro plazo: revisar §9 antes de cambiar de plan.
+- **También falta:** agregar la versión a `LEGAL_RELEASES`, configurar `LEGAL_PRIVACY_VERSION=privacy-2026-12-23` en la API y actualizar los formularios de Google Play y App Store antes de publicar un build con la clave de PostHog.
+- **Criterio de cierre:** política publicada antes del primer build con medición y formularios de las tiendas actualizados.
 
 ## Puntos cerrados por los cambios incorporados en `main`
 
