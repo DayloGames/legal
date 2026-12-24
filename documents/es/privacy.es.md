@@ -1,6 +1,6 @@
 # Política de privacidad de Daylo Games
 
-Versión: `privacy-2026-12-10`. Vigente desde el 10 de diciembre de 2026.
+Versión: `privacy-2026-12-23`. Vigente desde el 23 de diciembre de 2026.
 
 ## 1. Quién trata tus datos
 
@@ -30,13 +30,15 @@ Para consultas de privacidad y solicitudes sobre tus datos: support@daylogames.c
 
 **Datos técnicos.** La conexión con nuestros servicios puede generar IP y metadatos de red, dispositivo y solicitudes. Los servicios de diagnóstico pueden recibir errores, información de rendimiento, registros técnicos e identificadores de cuenta. Los servicios publicitarios pueden procesar señales de dispositivo, identificadores y actividad publicitaria según tus preferencias y la configuración aplicable. Para medir nuestras campañas de publicidad en Meta, la app informa a Meta la instalación y las aperturas de la app junto con datos del dispositivo y, si lo permitís, el identificador publicitario (sección 7).
 
+**Uso de la app.** Para decidir qué mejorar, medimos las pantallas que abrís, los elementos que ves y tocás, los juegos que empezás, cuánto duran y cómo terminan, y los pasos que seguís en el tutorial, los desafíos, la tienda, los anuncios con recompensa, las notificaciones, el avatar y la vinculación de cuenta. Estos datos se asocian a un identificador aleatorio de la instalación e incluyen datos técnicos: modelo o tipo de dispositivo, sistema operativo, versión de la app, tamaño de pantalla, idioma y zona horaria. No incluyen tu nombre, tu email, tu identificador de cuenta, el importe de tus compras ni el contenido de tus tableros o mensajes. No grabamos tu pantalla. La medición empieza después de que aceptás los Términos y podés desactivarla (sección 7).
+
 **Comentarios y reportes de anuncios.** Si nos escribís desde **Perfil → Enviar comentarios** o **Perfil → Reportar un anuncio**, guardamos el tipo de mensaje, lo que escribas, el email opcional que dejes para responderte, la versión de la app y la plataforma. Si reportás un anuncio, guardamos también el lugar de la app y el momento en que se mostró el último anuncio en tu dispositivo, para poder identificarlo con nuestro proveedor de publicidad.
 
 **Soporte.** Si nos contactás por email, tratamos tus datos de contacto y la información que aportes para atender la consulta.
 
 ## 3. Para qué y con qué fundamento
 
-Usamos los datos para operar cuentas y partidas, sincronizar progreso, ofrecer funciones sociales, entregar bienes y beneficios, verificar compras y recompensas, atender solicitudes, prevenir fraude y abuso, y diagnosticar fallos. Si hay publicidad, usamos los datos correspondientes para servirla y gestionar sus preferencias. También medimos cuántas instalaciones generan nuestras propias campañas publicitarias.
+Usamos los datos para operar cuentas y partidas, sincronizar progreso, ofrecer funciones sociales, entregar bienes y beneficios, verificar compras y recompensas, atender solicitudes, prevenir fraude y abuso, y diagnosticar fallos. Si hay publicidad, usamos los datos correspondientes para servirla y gestionar sus preferencias. También medimos cuántas instalaciones generan nuestras propias campañas publicitarias y cómo se usa la app, para decidir qué mejorar.
 
 Usamos tus datos con estos fundamentos (Ley 25.326, art. 5):
 
@@ -47,6 +49,7 @@ Usamos tus datos con estos fundamentos (Ley 25.326, art. 5):
 | Compras, suscripciones, entrega de bienes, reembolsos y reclamos | Es necesario para cumplir el contrato de compra y atender los derechos que te da la ley de defensa del consumidor. |
 | Reportes, moderación y prevención de fraude y abuso | Es necesario para aplicar los Términos y las [Reglas de comunidad](community.es.md), que forman parte del servicio. |
 | Diagnóstico de fallos y seguridad | Es necesario para que el servicio funcione de forma estable y segura. Se limita a datos técnicos y al identificador de cuenta. |
+| Medición del uso de la app | Mejorar el servicio que prestamos, con datos que no incluyen tu nombre, tu email ni tu identificador de cuenta. Podés desactivarla cuando quieras (sección 7). |
 | Anuncios no personalizados y anuncios con recompensa | Forman parte del servicio gratuito que aceptás en los Términos. |
 | Gestión de permisos, instalaciones y preferencias de notificaciones | Es necesario para guardar tus elecciones, asociarlas al teléfono y evitar envíos cuando no los permitís. |
 | Recordatorio diario y avisos de amistad y versus | Es necesario para prestar las funciones del servicio que aceptás en los Términos, si permitiste las notificaciones en tu teléfono. Podés desactivarlos cuando quieras. |
@@ -73,7 +76,7 @@ No mostramos tu email de acceso en los perfiles sociales de la app. Tampoco entr
 
 ## 5. Servicios que intervienen
 
-Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob, Meta, RevenueCat y Expo intervienen en el servicio. Sus funciones principales son:
+Los proveedores Supabase, Render, Cloudflare/R2, Sentry, PostHog, Google AdMob, Meta, RevenueCat y Expo intervienen en el servicio. Sus funciones principales son:
 
 | Servicio | Función y datos principales |
 | --- | --- |
@@ -81,6 +84,7 @@ Los proveedores Supabase, Render, Cloudflare/R2, Sentry, Google AdMob, Meta, Rev
 | Render | Alojamiento del backend y procesamiento de solicitudes y registros técnicos. |
 | Cloudflare/R2 | Entrega y protección del tráfico y almacenamiento de recursos. |
 | Sentry | Diagnóstico de fallos, con datos técnicos e identificadores; las capturas de registros y rendimiento dependen de la configuración. |
+| PostHog | Medición del uso de la app: recibe los datos de uso y técnicos descriptos en la sección 2, con un identificador aleatorio de la instalación. Usamos su servicio alojado en la Unión Europea. Como todo servicio en línea, recibe la dirección IP al conectarse; no la usamos para ubicarte. |
 | Google AdMob y proveedores configurados | Publicidad y consentimiento; identificación de cuenta y verificación de recompensas de anuncios opcionales. |
 | Meta | Medición de nuestras campañas publicitarias en Facebook e Instagram: recibe la instalación y las aperturas de la app, datos técnicos del dispositivo, la dirección IP y, si lo permitís, el identificador publicitario. No recibe tu email, tu nombre ni tu actividad de juego. |
 | RevenueCat | Verificación y gestión de compras/suscripciones asociadas a tu identificador de cuenta. |
@@ -103,11 +107,13 @@ En iOS, el identificador publicitario solo se usa si lo autorizás en el aviso d
 
 **Medición de campañas en Meta.** Cuando la app puede mostrar anuncios según tus preferencias, el SDK de Meta le informa la instalación y las aperturas de la app. Meta usa esa información para saber si la instalación vino de un anuncio nuestro en Facebook o Instagram, y para mostrarnos resultados agregados de nuestras campañas. En iOS, si no autorizás el rastreo, Meta mide sin el identificador publicitario y con resultados agregados. Podés limitar esta medición rechazando el rastreo en iOS, eliminando el ID de publicidad en Android o desde la configuración de anuncios de tu cuenta de Meta. Meta trata esos datos también según su propia [política de privacidad](https://www.facebook.com/privacy/policy/).
 
+**Medición del uso de la app.** Está activada desde que aceptás los Términos. Podés desactivarla cuando quieras en **Perfil → Compartir datos de uso anónimos**: desde ese momento la app deja de enviar esos datos. Desactivarla no cambia ninguna función. No usamos esta medición para mostrarte publicidad ni la compartimos con redes publicitarias.
+
 Los anuncios los proveen terceros. Podés reportar un anuncio inapropiado desde **Perfil → Reportar un anuncio**; el menú propio del anuncio (ícono «i») envía tu opinión a Google, no a nosotros.
 
 ## 8. Almacenamiento en tu dispositivo
 
-Usamos almacenamiento local para mantener la sesión, preferencias, el identificador y la credencial de instalación para notificaciones (en el almacenamiento seguro del sistema), frecuencia de anuncios, el último anuncio mostrado (lugar y hora, para un posible reporte) y datos necesarios de los servicios integrados. Eliminar la app o sus datos locales puede hacer que pierdas acceso al progreso de invitado. Desinstalar no constituye una solicitud de eliminación de datos del servidor ni cancela una suscripción.
+Usamos almacenamiento local para mantener la sesión, preferencias, el identificador y la credencial de instalación para notificaciones (en el almacenamiento seguro del sistema), frecuencia de anuncios, el último anuncio mostrado (lugar y hora, para un posible reporte), el identificador aleatorio de medición, los datos de uso pendientes de envío y tu elección sobre esa medición, y datos necesarios de los servicios integrados. Eliminar la app o sus datos locales puede hacer que pierdas acceso al progreso de invitado. Desinstalar no constituye una solicitud de eliminación de datos del servidor ni cancela una suscripción.
 
 ## 9. Conservación y eliminación
 
@@ -134,11 +140,14 @@ Cuando eliminás tu cuenta, o cuando dejamos de necesitar ciertos registros, los
 | Parámetros personales del texto de cada notificación, como el nombre de quien la originó | **30 días** desde la notificación, una vez procesada o finalizada | Armar el aviso y reintentarlo. |
 | Registro mínimo de cada notificación, sin el texto del aviso: tipo, identificadores de las cuentas y del recurso relacionado, y clave para no repetirla | **90 días** desde la notificación, o desde el cierre de la campaña | Evitar avisos duplicados. |
 | Instalación para notificaciones de un teléfono sin uso: token, identificador, hash de la credencial, estado del permiso y demás datos de instalación | Se desactiva a los **90 días** sin uso y se borra a los **180 días** | Dejar de enviar a teléfonos que ya no usan la app. |
+| Datos de medición del uso de la app en PostHog | **1 año** desde que se registran; después vencen y PostHog los elimina según sus propios procesos | Comparar el uso en el tiempo y decidir mejoras. |
 | Emails de soporte | **1 año** desde que se cierra la consulta | Seguir consultas y reclamos. Si hay un reclamo de compra pendiente, hasta que se resuelva. |
 
 Podemos conservar datos por más tiempo solo cuando una ley nos lo exija, para atender un requerimiento de una autoridad competente o para ejercer o defender derechos en un reclamo en curso, y únicamente mientras dure esa necesidad.
 
-Una limpieza automática diaria borra cada categoría al vencer su plazo.
+En nuestros sistemas, una limpieza automática diaria borra cada categoría al vencer su plazo.
+
+Los datos de medición del uso de la app no están vinculados a tu cuenta. Por eso no podemos ubicarlos a partir de ella y no se borran al eliminarla, sino al vencer el plazo de la tabla. Podés detener la medición en cualquier momento desde el Perfil.
 
 Consultá [Eliminación de cuenta](delete-account.es.md) para los pasos y efectos sobre progreso y compras.
 
