@@ -1,6 +1,6 @@
 # Créditos y licencias de Daylo Games
 
-Última actualización: 26 de octubre de 2026.
+Última actualización: 28 de diciembre de 2026.
 
 ## Imágenes de Picture Cross
 
@@ -389,7 +389,7 @@ License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - Vulture ([`vulture`](https://game-icons.net/1x1/lorc/vulture.html), 10x10, 15x15)
 - Tower ([`white-tower`](https://game-icons.net/1x1/lorc/white-tower.html), 15x15)
 
-Los otros 48 tableros del catálogo (de 5×5) fueron dibujados por el equipo para Daylo y no requieren atribución.
+Los otros 73 tableros del catálogo (55 de 5×5, 12 de 10×10 y 6 de 15×15) son dibujos propios, hechos para Daylo directamente sobre la grilla, y no requieren atribución.
 
 ## Recursos realizados por el equipo con IA
 
